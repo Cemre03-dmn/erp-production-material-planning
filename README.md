@@ -37,7 +37,9 @@ The main product is **HA-001 Hydraulic Actuator**, made of six components:
 
 ## Repository Contents
 - `ERP_Production_Material_Planning.docx`: Full project report
+- Production_Analysis.xlsx`: Operation time, capacity and cost calculations (Excel)
 
 ## Tech Stack
 
 Odoo ERP · Excel · Power BI · Inventory management · BOM · MRP · Capacity planning · Cost analysis
+
