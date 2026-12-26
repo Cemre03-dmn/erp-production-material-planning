@@ -36,8 +36,7 @@ The main product is **HA-001 Hydraulic Actuator**, made of six components:
 7. **Cost analysis:** Material cost for 30 units is 66,000 TL. Work center cost for 30 units is 63,946.86 TL.
 
 ## Repository Contents
-
-- `SAVUNMA SANAYİNDE ERP DESTEKLİ ÜRETİM VE MALZEME PLANLAMA SİSTEMİ.docx`: Full project report (in Turkish)
+- `ERP_Production_Material_Planning.docx`: Full project report
 
 ## Tech Stack
 
